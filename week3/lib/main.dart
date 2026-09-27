@@ -1,11 +1,10 @@
 import 'package:flutter/material.dart';
 
-// 1. 앱의 시작점
 void main() {
   runApp(const MyApp());
 }
 
-// 2. 메인 앱 위젯
+// 메인 앱 위젯
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
@@ -28,7 +27,7 @@ class MyApp extends StatelessWidget {
                 ),
 
                 const SizedBox(height: 20), // 여백
-                // 3. 작성하신 긴 설명 글
+
                 const Text(
                   '플러터는 Dart라는 언어를 사용하며 Java, JavaScript, C# 등과 유사해 배우기 쉬운 편이며, '
                   '화면이 한 번 그려지면 내용이 바뀌지 않는 정적인 화면에 사용하는 StatelessWidget (상태가 없는 위젯)과 '
