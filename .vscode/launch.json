@@ -1,0 +1,95 @@
+{
+    // IntelliSense를 사용하여 가능한 특성에 대해 알아보세요.
+    // 기존 특성에 대한 설명을 보려면 가리킵니다.
+    // 자세한 내용을 보려면 https://go.microsoft.com/fwlink/?linkid=830387을(를) 방문하세요.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "week2",
+            "cwd": "week2",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "week2 (profile mode)",
+            "cwd": "week2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "week2 (release mode)",
+            "cwd": "week2",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "week3",
+            "cwd": "week3",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "week3 (profile mode)",
+            "cwd": "week3",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "week3 (release mode)",
+            "cwd": "week3",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "week4",
+            "cwd": "week4",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "week4 (profile mode)",
+            "cwd": "week4",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "week4 (release mode)",
+            "cwd": "week4",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "week5",
+            "cwd": "week5",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "week5 (profile mode)",
+            "cwd": "week5",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "week5 (release mode)",
+            "cwd": "week5",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        },
+        {
+            "name": "현재 Dart 파일 실행",
+            "type": "dart",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${fileDirname}/.."
+        }
+    ]
+}
