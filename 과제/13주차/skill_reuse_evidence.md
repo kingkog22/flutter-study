@@ -199,9 +199,9 @@
 
 ---
 
-## 11. 변경 파일 및 추후 제출용 커밋 링크
+## 11. 변경 파일 및 제출 커밋 링크
 
 - **신규 작성 파일**: [`skill_reuse_evidence.md`](./skill_reuse_evidence.md)
 - **부분 수정 파일**: [`README.md`](./README.md) (5.4절 스킬 재사용 실습 결과 및 7.1절 제출 파일 목록만 반영; 원본 파일명 `week13_submission.md`)
 - **원형 보존 확인**: `lib/`, `test/`, `PRD.md`, `AGENTS.md`, `.agents/skills/**`, `.agents/workflows/**`, `review_before.md`, `review_after.md`, `aaa_test_evidence.md`, `task_checklist.md` 무수정 유지
-- **변경 커밋 링크**: _(추후 실제 Git 커밋 및 GitHub 업로드 단계 완료 후 기록)_
+- **변경 커밋 링크 (테스트 코드 및 제출 자료 반영 커밋)**: https://github.com/kingkog22/flutter-study/commit/508b57b98b73499e5ba9249dc276e29f9973f234 (`508b57b`)

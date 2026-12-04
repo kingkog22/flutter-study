@@ -250,8 +250,7 @@ GitHub 제출용 복사본(`과제/13주차`, `lib/gemini_proxy_service.dart` �
 | `test/` (4개 테스트 파일: `ai_recommendation_aaa_test.dart`, `ai_study_recommendation_test.dart`, `gemini_proxy_service_test.dart`, `widget_test.dart`) | 대표 AAA 테스트 7건 및 기존 37건 포함 총 44건 자동화 테스트 |
 | `pubspec.yaml`, `pubspec.lock`, `analysis_options.yaml`, `.gitignore` | Flutter 테스트·정적 분석 재현용 프로젝트 설정 및 무시 규칙 |
 
-### 7.2 변경 커밋 링크 (GitHub 제출 후 기입)
+### 7.2 변경 커밋 링크
 
-- **1차 검사 및 PRD/규칙·스킬 적용 커밋 링크**: _(GitHub 커밋 및 푸시 완료 후 실제 URL 기입)_
-- **2차 검사·결함 수정 및 AAA 테스트 추가 커밋 링크**: _(GitHub 커밋 및 푸시 완료 후 실제 URL 기입)_
-- **13주차 최종 제출 보고서 커밋 링크**: _(GitHub 커밋 및 푸시 완료 후 실제 URL 기입)_
+- **13주차 과제 1차 제출 커밋 (PRD·규칙·스킬·워크플로우·1/2차 검사 보고서·AAA 테스트·스킬 재사용 증빙·소스코드 일괄 반영)**: https://github.com/kingkog22/flutter-study/commit/508b57b98b73499e5ba9249dc276e29f9973f234 (`508b57b`)
+- **과제/13주차 제출 폴더 링크**: https://github.com/kingkog22/flutter-study/tree/main/%EA%B3%BC%EC%A0%9C/13%EC%A3%BC%EC%B0%A8
