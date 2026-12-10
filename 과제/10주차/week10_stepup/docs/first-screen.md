@@ -229,4 +229,4 @@ flutter --version 및 flutter devices 명령을 통해 SDK 버전과 Windows 실
 
 - 프로젝트 경로: 과제/10주차/week10_stepup
 - GitHub 저장소: https://github.com/kingkog22/flutter-study
-- 제출 커밋 링크: 커밋 후 추가 예정
+- 제출 커밋 링크: https://github.com/kingkog22/flutter-study/commit/844d2d81086d4740adfd009a555bc72f7806a312
