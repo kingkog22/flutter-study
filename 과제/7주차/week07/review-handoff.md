@@ -122,4 +122,4 @@
 - 본인 개인 저장소 링크:
   https://github.com/kingkog22/flutter-study
 - 의미 있는 커밋 링크:
-  7주차 과제 커밋 및 GitHub 업로드 후 기록 예정
+  https://github.com/kingkog22/flutter-study/commit/13f6f460642f4e7cf036a0224f009093f6f66462
