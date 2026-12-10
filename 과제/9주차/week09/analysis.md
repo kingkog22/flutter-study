@@ -170,4 +170,4 @@ StepUp은 대학생의 시험·과제 일정과 공부 기록을 과목 중심�
 - 코드 변경 및 실제 실행: 이번 9주차 기획 실습에서는 수행하지 않음.
 - 기존 StepUp 실제 프로젝트와의 코드 대조: 이번 실습에서 수행하지 않음.
 - 개인 GitHub 저장소: https://github.com/kingkog22/flutter-study
-- 제출 커밋 링크: 최종 커밋 후 기록 예정
+- 제출 커밋 링크: https://github.com/kingkog22/flutter-study/commit/20bdbdf513eb8f824d1ebad87b38c186ab35ed96

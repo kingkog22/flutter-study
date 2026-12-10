@@ -390,7 +390,7 @@ git status
 - 실제 StepUp 프로젝트 코드: 이번 9주차 기획 실습에서는 직접 대조하지 않음.
 - 정적 분석: 해당 없음 — 기획 문서만 변경
 - 개인 저장소: https://github.com/kingkog22/flutter-study
-- 제출 커밋 링크: 최종 커밋 후 기록 예정
+- 제출 커밋 링크: https://github.com/kingkog22/flutter-study/commit/20bdbdf513eb8f824d1ebad87b38c186ab35ed96
 
 ### 프로젝트 소개용 1분 설명
 
